@@ -16,6 +16,8 @@ This project argues that generative, auto-regressive models are fundamentally ov
 
 The model processes raw, unstructured log strings through a sub-word tokenizer, mapping them to dense vector embeddings. These embeddings pass through six transformer encoder layers, utilizing multi-head self-attention to weigh the contextual importance of each token (e.g., associating an IP address with a subsequent "timeout" flag). The final hidden state of the `[CLS]` token is passed through a linear classifier to output a binary logit representing the system state.
 
+<img src="architecture_diagram.png" alt="Alt text here" width="500"/>
+
 ## 4. Dataset and Methodology
 The model was fine-tuned using real-world system logs from the **HDFS (Hadoop Distributed File System)** dataset. 
 
